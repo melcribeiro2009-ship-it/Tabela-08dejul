@@ -1,0 +1,12 @@
+table {
+    
+ }
+th, td{
+    border: solid 1px rgb(1, 11, 14); 
+    width: 12%;
+ }
+ caption{
+     color: #0c6161; 
+     font-weight: 700;
+
+ }
